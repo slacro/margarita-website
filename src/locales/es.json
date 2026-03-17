@@ -1,0 +1,234 @@
+{
+    "nav": {
+        "tours": "Tours",
+        "gallery": "Fotografía",
+        "faq": "Preguntas",
+        "book": "Reservar",
+        "store": "Tienda"
+    },
+    "hero": {
+        "badge": "BIENVENIDO AL PARAÍSO",
+        "title": "Descubre la Perla del Caribe",
+        "subtitle": "Impresionantes tours fotográficos, aventuras privadas exclusivas, experimenta la Isla de Margarita como nunca antes.",
+        "explore": "Explorar Tours",
+        "gallery": "Ver Galería"
+    },
+    "packages": {
+        "title": "Aventuras Exclusivas",
+        "subtitle": "Elige el tour fotográfico perfecto para tu experiencia en la Isla de Margarita.",
+        "popular": "Más Popular",
+        "book": "Reservar",
+        "photo_title": "Experiencias Fotográficas",
+        "photo_subtitle": "Desde sesiones personalizadas hasta el combo perfecto: explora la isla mientras posas.",
+        "photo_standalone_title": "Sesiones Personalizadas",
+        "photo_standalone_desc": "Trae tu propia idea (¡incluso tu traje de pirata!) o déjate asesorar. Sesiones de 1 a 2 horas en 1 o 2 locaciones mágicas. Incluye fotos editadas en alta resolución.",
+        "photo_combo_title": "El Combo Perfecto: Tour + Sesión",
+        "photo_combo_desc": "¿Por qué elegir entre conocer la isla y tener fotos increíbles? Añade una sesión de fotos profesional a cualquier tour de tu elección y nosotros capturamos tus mejores recuerdos."
+    },
+    "gallery": {
+        "title": "Galería de Momentos",
+        "subtitle": "Una colección visual de momentos inolvidables en el paraíso tropical capturados por nuestro equipo."
+    },
+    "faq": {
+        "title": "Preguntas Frecuentes",
+        "testimonials": "Lo que dicen nuestros clientes",
+        "q1": "¿Qué incluye un tour fotográfico?",
+        "a1": "Nuestros tours incluyen fotografía profesional, transporte desde y hacia lugares selectos, y una galería de imágenes editadas en 48 horas.",
+        "q2": "¿Necesito saber cómo posar?",
+        "a2": "¡Para nada! Nuestros fotógrafos expertos te guiarán a través de poses naturales y favorecedoras durante toda la experiencia.",
+        "q3": "¿Puedo llevar mi propia ropa?",
+        "a3": "Absolutamente. Dependiendo del paquete que elijas, puedes traer hasta 3 cambios de ropa para la sesión.",
+        "q4": "¿Cuánto tiempo se tarda en entregar las fotos?",
+        "a4": "Recibirás un enlace a tu galería digital privada en un plazo de 48 a 72 horas luego de tu sesión.",
+        "q5": "¿Qué debo llevar el día del tour?",
+        "a5": "Recomendamos protector solar, gafas de sol, calzado cómodo, tu traje de baño favorito y mucha agua. ¡Y no olvides tus cambios de ropa si el tour lo permite!",
+        "q6": "¿Los precios son por persona o por grupo?",
+        "a6": "Nuestros precios para tours privados son por el vehículo/servicio completo (hasta un límite de personas), no por individuo. Esto garantiza exclusividad.",
+        "q7": "¿Ofrecen tours en otros idiomas?",
+        "a7": "Sí, nuestros guías y fotógrafos hablan con fluidez Español, Inglés y Ruso.",
+        "q8": "¿Qué sucede si llueve?",
+        "a8": "En caso de lluvia intensa, buscaremos reprogramar la sesión para el momento más soleado posible sin costo adicional.",
+        "page_info": {
+            "badge": "Su Ayuda en la Isla",
+            "subtitle": "¿Tienes dudas sobre tu próxima aventura? Aquí recopilamos las respuestas a las preguntas más comunes de nuestros viajeros.",
+            "cta_title": "¿Aún tienes dudas?",
+            "cta_desc": "Estamos disponibles 24/7 para responder tus consultas personales por WhatsApp o Telegram."
+        },
+        "has_photo": "La reseña incluye foto"
+    },
+    "reviews": {
+        "katerina_name": "Katerina",
+        "katerina_comment": "La cosa es que, justo antes del viaje, de repente decidí que estaba gorda. Me miraba de arriba a abajo, mi barriga me devolvía la mirada desde abajo, básicamente saludándome. Especialmente por las noches después de cenar. Pero ahora veo mis fotos en traje de baño y sonrío. Nada mal en absoluto, con un bronceado fenomenal, elegante, hermosa. Me enamoré de mí misma, en resumen)",
+        "daria_name": "Daria Knyazeva",
+        "daria_comment": "¡Nastya, qué emoción! ¡¡¡Muchas gracias, chicos!!! ¡Fotos súper orgánicas y vivas!",
+        "marina_name": "Marina",
+        "marina_comment": "Todas las fotos son increíbles. ¡¡¡Pero es exactamente aquí donde capturaron mi verdadero yo!!! Gracias 😘 😘 😘 😘",
+        "nikita_name": "Nikita",
+        "nikita_comment": "Planeamos una sesión de fotos para nuestra luna de miel. ¡Muchas gracias! Excelentes fotos 🤩",
+        "evgenia_name": "Evgenia",
+        "evgenia_comment": "¡Fotos mágicas! Por lo general, los fotógrafos de los resorts solo toman fotos rápido en la playa y listo, pero este enfoque es diferente: estuvimos en distintas locaciones, cambiamos de vestuario, ¡y como resultado conseguimos un montón de contenido diverso! ¡Gracias!",
+        "elena_dmitry_name": "Elena y Dmitry",
+        "elena_dmitry_comment": "¡¡¡Muchas gracias!!! ¡Voy corriendo a publicar un post! Fue una excelente decisión visitar su soleado país 👍"
+    },
+    "tours": {
+        "overview": "Descripción General",
+        "about_activity": "Sobre esta actividad",
+        "pickup": "Punto de encuentro",
+        "guide": "Guía Local Bilingüe",
+        "back_btn": "Volver a Tours",
+        "book_widget_title": "¡Reserva tu aventura hoy!",
+        "book_widget_desc": "Selecciona la fecha de tu preferencia y la cantidad de personas.",
+        "book_button_action": "Reservar Ahora",
+        "page_subtitle": "Descubre nuestro catálogo completo de experiencias privadas, sesiones de fotos y aventuras ocultas en la isla.",
+        "not_found": "Tour no encontrado",
+        "return_home": "Volver al inicio",
+        "pricing": "Precio",
+        "locations": "Hotel, Aeropuerto, Puerto",
+        "sections": {
+            "highlights": "¿Por qué elegir este tour?",
+            "description": "Descripción Completa",
+            "itinerary": "Itinerario (Ruta Flexible)",
+            "important_info": "Información Importante",
+            "inclusions": "INCLUSIONES"
+        },
+        "smart": {
+            "title": "Smart Private Tour",
+            "duration": "Día Completo (Flexible 8-10h)",
+            "overview": "Descubre las dos caras de la isla en una experiencia \"todo incluido\".",
+            "description": "Acompáñanos en un recorrido inmersivo que te llevará desde los paisajes indómitos de Macanao hasta el clima fresco y las vistas panorámicas de La Sierra. Un día diseñado para conectar con la naturaleza, la cultura local y capturar las mejores postales de tus vacaciones.",
+            "highlights": "• Experiencia Todo Incluido: Olvídate de sorpresas, nosotros nos encargamos de todo.\n• Dos Mundos en un Día: Desde el desierto de Macanao hasta la selva nublada de La Sierra.\n• Conexión Real: Vive la cultura local, la gastronomía y la fe de la isla.\n• Fotos Postales: Lugares elegidos estratégicamente para tus mejores capturas.",
+            "itinerary": "🐎 El \"Lejano Oeste\" a Caballo: Cabalgaremos por senderos montañosos y playa en Macanao.\n🌵 Oasis de Pitahayas: Visita a granja exótica con degustación de fruta fresca.\n🐋 Museo Marino: Conoce la biodiversidad y la historia de nuestra isla.\n🍽️ Almuerzo Costero: Pesca fresca del día en una cantina acogedora.\n⛪ Tradición en El Valle: Visita a la icónica Basílica del Valle del Espíritu Santo.\n⛰️ La Sierra y Cerro Copey: Caminata corta por granja de altura con vistas panorámicas.",
+            "important_info": "• Recogida y regreso en tu hotel, puerto o aeropuerto.\n• No se requiere experiencia previa en equitación: un instructor experto te acompañará y brindará una inducción básica para disfrutar la cabalgata con total seguridad.\n• Confirmación inmediata de tu reserva.\n• Tour 100% privado: solo tú y tu grupo.\n• Opciones de menú alternativas (sin pescado) disponibles.\n• Recomendamos llevar calzado cómodo, protector solar y cámara.",
+            "inclusions": "• Almuerzo completo y bebidas locales.\n• Degustación de frutas de temporada en las granjas.\n• Todas las entradas a museos y parques mencionados.\n• Transporte privado con aire acondicionado.\n• Guía bilingüe experto certificado.",
+            "price": "Contáctanos"
+        },
+        "hit": {
+            "title": "Hit Photo Experience",
+            "duration": "Tour Privado de 4 Horas",
+            "overview": "El punto medio perfecto. Nuestra Hit Photo Experience dura 4 horas...",
+            "description": "El punto medio perfecto. Nuestra Hit Photo Experience dura 4 horas, dándote tiempo de sobra para cambiarte de ropa, visitar lugares icónicos y disfrutar del ritmo relajado con tiempo integrado para fotos y aperitivos.",
+            "highlights": "• Duración Ideal: 4 horas para explorar sin prisas.\n• Cambios de Vestuario: Tiempo dedicado para lograr diferentes looks.\n• Iconos de la Isla: Visita los puntos más fotogénicos y emblemáticos.\n• Ritmo Relajado: Disfruta de la isla a tu manera con tiempo para snacks.",
+            "itinerary": "📸 Sesiones de Fotos: Puntos estratégicos para capturar la esencia de Margarita.\n⛪ Iglesias Icónicas: Visita a monumentos históricos con cúpulas azules y blancas.\n🏖️ Tiempo de Relax: Paradas en playas seleccionadas para fotos y descanso.\n🍹 Degustación Local: Paradas opcionales para probar aperitivos y bebidas típicas.",
+            "important_info": "• Confirmación de reserva en 24 horas.\n• Posibilidad de personalizar la ruta según tus preferencias.\n• Recomendamos traer 2 o 3 cambios de ropa.\n• Incluye tiempo para paradas cortas de snacks y fotos.",
+            "inclusions": "• Fotografía profesional de alta calidad.\n• Galería digital privada enviada en 48-72h.\n• Transporte privado ida y vuelta.\n• Guía local experto en la isla.",
+            "price": "Contáctanos"
+        },
+        "vip": {
+            "title": "VIP 3-Hours Drone & Stills",
+            "duration": "Tour Privado de 3 Horas",
+            "overview": "Para los que quieren perspectivas insuperables. Este tour VIP incluye tomas aereas con dron...",
+            "description": "Para los que quieren perspectivas insuperables. Este tour VIP incluye un operador experto de dron junto con fotografía tradicional, capturando tanto aéreas impresionantes como primeros planos íntimos de tu viaje por la isla.",
+            "highlights": "• Perspectivas Aéreas: Capturas únicas con dron profesional.\n• Contenido Cinematográfico: Video y fotos desde ángulos imposibles.\n• Sesión Dual: Fotografía profesional de cámara y tomas de drone.\n• Exclusividad VIP: Un equipo dedicado solo para tu experiencia.",
+            "itinerary": "🚁 Tomas de Dron: Sesiones en acantilados, playas y monumentos.\n📷 Fotografía de Autor: Retratos cuidados en locaciones premium.\n🌊 Recorrido Costero: Selección de los puntos con mejor visual desde el aire.\n🏁 Montaje Creativo: Planificación de tomas para un resultado cinematográfico.",
+            "important_info": "• Sujeto a condiciones climáticas para el vuelo del dron.\n• Confirmación de reserva rápida.\n• Recomendamos ropa que contraste con los paisajes naturales.\n• El operador de dron cumple con todas las normativas locales.",
+            "inclusions": "• Operador de dron profesional dedicado.\n• Fotografía profesional de cámara fija.\n• Galería con fotos aéreas y terrestres.\n• Transporte privado de lujo.\n• Guía experto bilingüe.",
+            "price": "Contáctanos"
+        },
+        "full": {
+            "title": "Full Day Island Adventure",
+            "duration": "Tour Privado Todo el Día",
+            "overview": "Una inmersión profunda a la Isla de Margarita. Visita playas escondidas, vistas de montaña...",
+            "description": "Una inmersión profunda en la Isla de Margarita. Visita gemas costeras ocultas, miradores de montaña, secretos culinarios locales y termina el día viendo el mejor atardecer de la isla. Diseñado para viajeros que quieren quedarse y saborear, no correr.",
+            "highlights": "• Inmersión Total: El recorrido más completo disponible en la isla.\n• Gemas Ocultas: Lugares que los tours convencionales no visitan.\n• Gastronomía Auténtica: Almuerzo en restaurante local recomendado.\n• Atardecer Mágico: Cierre del día en el mejor punto de observación.",
+            "itinerary": "🏜️ Desierto de Macanao: Exploración de la zona más salvaje y virgen.\n⛰️ Miradores de Montaña: Vistas panorámicas de 360 grados de la isla.\n🥘 Experiencia Gourmet: Almuerzo con sabores locales auténticos.\n🌅 Ceremonia del Atardecer: Relájate con la mejor vista mientras cae el sol.",
+            "important_info": "• Día completo de actividad (aprox. 8-10 horas).\n• Ideal para grupos que quieren ver \"todo\" Margarita en un día.\n• Se recomienda llevar traje de baño, toalla y protector solar.\n• Almuerzo incluido en el precio del tour.",
+            "inclusions": "• Almuerzo completo en restaurante local.\n• Hidratación y snacks durante el recorrido.\n• Todas las entradas y accesos garantizados.\n• Transporte privado premium todo el día.\n• Guía dedicado exclusivo.",
+            "price": "Contáctanos"
+        },
+        "traditions": {
+            "title": "Tradiciones y Encanto: Pueblos, Pampatar y La Asunción",
+            "duration": "Día Completo (A tu propio ritmo)",
+            "overview": "Descubre la esencia colonial y cultural de la isla en este recorrido diseñado para los amantes de la historia y los paisajes pintorescos.",
+            "description": "Descubre la esencia colonial y cultural de la isla en este recorrido diseñado para los amantes de la historia y los paisajes pintorescos. Desde museos interactivos hasta castillos junto al mar y calles empedradas, este tour te ofrece un día lleno de contrastes, anécdotas y escenarios perfectos para tus fotografías.",
+            "highlights": "• Joya Histórica: Sumérgete en la cultura y arquitectura colonial de la isla.\n• Museos Interactivos: Visita Pueblos de Margarita, una obra de arte al aire libre.\n• Vistas de 360 Grados: Sube al Faro Punta Ballena para una panorámica total.\n• Arte Local: Murales vibrantes y tiendas de artesanía auténtica en La Asunción.",
+            "itinerary": "🏛️ Viaje al Pasado en Pueblos de Margarita: Recreación de la arquitectura y música tradicional.\n⚓ Historia y Vistas en Pampatar: Castillo San Carlos Borromeo, Iglesia del Cristo y Faro Punta Ballena.\n🏖️ Almuerzo y Relax en la Playa: Pausa frente al mar para recargar energías.\n⛪ Encanto Colonial en La Asunción: Catedral de Nuestra Señora de la Asunción y Plaza Bolívar.\n🎨 Arte y Cultura Local: Bulevar histórico con murales y tiendas de artesanía.",
+            "important_info": "• Recogida y regreso en tu hotel.\n• El almuerzo no está incluido para ofrecerte flexibilidad total frente a la playa.\n• Tour 100% privado y personalizado.\n• Recomendamos calzado para caminar por calles empedradas.",
+            "inclusions": "• Transporte ida y vuelta desde tu hotel.\n• Entrada al museo interactivo \"Pueblos de Margarita\".\n• Visitas guiadas al Castillo, Faro e Iglesias.\n• Guía acompañante especializado.",
+            "price": "Contáctanos"
+        },
+        "nature": {
+            "title": "Tour Esencia y Naturaleza: Pueblos, La Restinga, Pampatar y La Asunción",
+            "duration": "Día Completo (Sin prisas)",
+            "overview": "El equilibrio perfecto entre cultura, historia colonial y nuestra maravilla natural. Visita manglares y castillos en un solo día.",
+            "description": "Eleva tu experiencia en Margarita sumando a la ruta histórica una inmersión en el ecosistema más fascinante de la isla. Este recorrido está diseñado para quienes desean capturar la diversidad margariteña en un solo día: desde museos interactivos y castillos junto al mar, hasta laberintos de manglares y auténtica artesanía local.",
+            "highlights": "• Inmersión Natural: Paseo privado en bote por los manglares de La Restinga.\n• Sabores del Mar: Degustación de ostras frescas directamente en la laguna.\n• Patrimonio Vivo: Explora Pueblos de Margarita y el Castillo de Pampatar.\n• Vistas Icónicas: Sube al Faro Punta Ballena para capturar la costa desde lo alto.",
+            "itinerary": "🏛️ Pueblos de Margarita: Museo a cielo abierto con arquitectura colonial y música tradicional.\n🌿 Laguna de La Restinga: Relajante paseo en bote (45 min) entre manglares y degustación de ostras.\n⚓ Baluarte de Pampatar: Castillo San Carlos Borromeo e histórica Iglesia del Cristo.\n🔭 Faro Punta Ballena: Vista panorámica de 360 grados de salinas y Mar Caribe.\n🥘 Almuerzo Costero: Pausa con sabores del mar frente a la vibrante bahía.\n⛪ La Asunción: Catedral histórica, Plaza Bolívar y recorrido por calles coloniales.",
+            "important_info": "• Paseo en bote sujeto a condiciones de marea favorables.\n• El almuerzo no está incluido, ofreciendo flexibilidad en la costa.\n• Recomendamos repelente biodegradable y protector solar.\n• Tour privado con itinerario adaptable.",
+            "inclusions": "• Transporte ida y vuelta privado.\n• Entrada al museo \"Pueblos de Margarita\".\n• Paseo privado en bote por el Parque Nacional La Restinga.\n• Guía acompañante durante toda la experiencia.",
+            "price": "Contáctanos"
+        },
+        "sea_to_table": {
+            "title": "Experiencia \"Sea-to-Table\": Pesca de Autor y Alta Cocina en la Playa",
+            "duration": "Día Completo (Flexible)",
+            "overview": "Un viaje culinario exclusivo desde las aguas del Caribe hasta tu paladar.",
+            "description": "Para los viajeros más exigentes y amantes de la gastronomía, hemos diseñado una experiencia privada y de lujo que redefine el concepto de comer pescado fresco. Acompáñanos en una jornada inolvidable donde te convertirás en protagonista de tu propio festín, pescando en aguas margariteñas y cocinando a la orilla del mar junto a un reconocido y premiado chef de la isla.",
+            "highlights": "• Aventura en el Mar Caribe: Comenzamos temprano zarpando en una embarcación privada.\n• Pesca Guiada: Nuestra tripulación te guiará para asegurar una excelente captura del día.\n• Compañía de un Chef Galardonado: Un prestigioso chef margariteño te acompañará desde el inicio.\n• Alta Cocina a la Orilla de la Playa: Tu pesca fresca se transforma en un plato gourmet de autor.",
+            "itinerary": "🚤 Aventura en el Mar Caribe: Zarpamos en embarcación privada hacia los mejores puntos de pesca y paseos por costa.\n🎣 Pesca Guiada: Emoción de pescar tu propio almuerzo con la guía e instrumentos de nuestra tripulación.\n👨‍🍳 Compañía de un Chef: Un chef estelar margariteño comparte sus conocimientos y secretos.\n🔥 Alta Cocina en la Arena: Estación de cocina al aire libre donde tu pesca fresca se prepara en vivo.\n🥂 Degustación y Relax: Disfruta de un almuerzo exquisito frente al mar en una playa apartada.",
+            "important_info": "• No se requiere experiencia previa en pesca, nuestros guías te ayudarán paso a paso.\n• El tipo de captura dependerá de la temporada, horario y las condiciones del mar.\n• Recomendamos llevar ropa fresca, traje de baño, protector solar y gorra o sombrero.\n• Es una experiencia completamente privada y exclusiva solo para ti y tu grupo.",
+            "inclusions": "• Transporte terrestre privado ida y vuelta desde y hacia tu hotel o residencia.\n• Paseo en embarcación privada con todo el equipo de pesca profesional a disposición.\n• Acompañamiento, historias y masterclass culinaria interactiva con un chef experto.\n• Almuerzo gourmet \"Sea-to-Table\" preparado en la playa con la recién hecha captura del día.\n• Hidratación, bebidas refrescantes y atención 100% personalizada durante todo el día.",
+            "price": "Contáctanos"
+        }
+    },
+    "footer": {
+        "desc": "Capturando el espíritu de la isla. Tours fotográficos y aventuras exclusivas en la Isla de Margarita.",
+        "links": "Enlaces Rápidos",
+        "contact": "Contacto",
+        "privacy": "Política de Privacidad",
+        "terms": "Términos de Servicio",
+        "rights": "Todos los derechos reservados."
+    },
+    "guides": {
+        "badge": "Guía Esencial de Viaje",
+        "title": "La Guía Definitiva de Margarita",
+        "desc": "¿Viajas a Isla Margarita y no quieres quedarte atrapado en la rutina del hotel? Diseñada por una residente de la isla y ex-colaboradora de National Geographic, esta es la guía en español más completa y honesta del mercado. Descubre rincones secretos, ahorra dinero evitando trampas para turistas y sumérgete en la verdadera cultura caribeña. Desde cómo identificar perlas reales hasta los mejores rincones para comer langosta barata. ¡Tu aventura inolvidable empieza aquí!",
+        "f1_title": "Consejos Prácticos",
+        "f1_desc": "Qué empacar exactamente, cómo manejar el dinero (efectivo vs. tarjetas) y cómo mantenerte seguro.",
+        "f2_title": "El Mapa Honesto",
+        "f2_desc": "Reseñas reales y sin filtros de los mejores alojamientos y una selección de playas para todos.",
+        "f3_title": "Rutas Secretas",
+        "f3_desc": "Lugares ocultos, restaurantes en montañas, fortalezas antipiratas, y excursión a Coche.",
+        "f4_title": "Guía de Compras",
+        "f4_desc": "Dónde comprar el mejor ron local, café y tutorial para distinguir perlas reales.",
+        "f5_title": "Logística y Transporte",
+        "f5_desc": "Todo sobre alquiler de vehículos, autos retro y cómo moverte independientemente.",
+        "f6_title": "¡Bono Exclusivo!",
+        "f6_desc": "Recibe $20 de descuento en cualquier servicio, sesión fotográfica o experiencia con nosotros.",
+        "btn": "Comprar Guía — $19.99"
+    },
+    "store": {
+        "page_subtitle": "Próximamente... Aquí podrás comprar nuestros productos exclusivos como ropa, accesorios y recuerdos de la isla.",
+        "coming_soon": "Próximamente"
+    },
+    "instagram": {
+        "title": "Historias y Tips 📸",
+        "subtitle": "Momentos, sonrisas y el detrás de escena de nuestras aventuras directamente desde nuestro Instagram",
+        "follow_us": "Síguenos en Instagram",
+        "posts": [
+            {
+                "id": "post1",
+                "content": "¡Algunas fotos verticales de nuestra excursión por la isla de Margarita! 😻 La magia es que durante el recorrido también encontramos el momento perfecto para ponernos nuestros hermosos vestidos voladores, incluso si es al atardecer y vemos salir la luna en el brillante cielo azul. 💫 ¡Reserva tu excursión con sesión de fotos por DM!",
+                "date": "21 Oct 2024"
+            },
+            {
+                "id": "post2",
+                "content": "🐠 ¡Qué día tan increíble! 🌵 Les comparto fotos de una reciente sesión de fotos y excursión con una familia maravillosa. En un solo día logramos: ✅ Comer pitahaya directamente de la plantación. ✅ Montar a caballo por el 'Lejano Oeste'. ✅ Sumergirnos en la historia en un museo privado interactivo. ✅ Almorzar la pesca fresca. 📸 ¡Y lo más importante: montones de fotos vívidas en alta calidad! ¡Escríbenos para organizar un viaje así!",
+                "date": "21 Sep 2024"
+            },
+            {
+                "id": "post3",
+                "content": "¡Sesión de fotos en Margarita para recién casados! 💍 Saben... a veces hay situaciones en las que realmente no te gusta que te tomen fotos, pero es un evento importante y 'hay que hacerlo'... En este caso, es muy importante que el fotógrafo cree la atmósfera fresca adecuada. ¡Entonces el resultado será sorprendentemente hermoso y tu proceso extra natural! En resumen, ¡somos expertos en esto, consúltanos!",
+                "date": "17 Ago 2024"
+            },
+            {
+                "id": "post4",
+                "content": "¡Ah, esos vestidos voladores! 😍 Son un salvavidas cuando tu límite de viaje es de 10kg y no tienes ropa extra glamurosa para una sesión de fotos. ¡La impresionante Oksana luciendo espectacular! 🔴 🍑",
+                "date": "30 Sep 2024"
+            }
+        ]
+    },
+    "videos": {
+        "title": "Nuestros Reels 🎬",
+        "subtitle": "Momentos dinámicos en los rincones más impresionantes.",
+        "description": "Explora nuestra Isla de Margarita en movimiento."
+    }
+}

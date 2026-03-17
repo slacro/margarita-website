@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border-dim: #e2e8f0;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --primary: #175b8e;
+  --primary-hover: #124b75;
+  --primary-foreground: #ffffff;
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+.dark {
+  --bg: #09090b;
+  --surface: #18181b;
+  --border-dim: #27272a;
+  --text-main: #fafafa;
+  --text-muted: #a1a1aa;
+  --primary: #38bdf8;
+  --primary-hover: #7dd3fc;
+  --primary-foreground: #0c4a6e;
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-border-dim: var(--border-dim);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+
+  --font-sans: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --radius-xl: 0.75rem;
+
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(calc(-50% - 1rem));
+    }
+  }
+}
+
+@layer base {
+
+  html,
+  body {
+    @apply bg-background text-text-main transition-colors duration-500 ease-in-out;
+  }
+}
+
+@layer utilities {
+  .animate-marquee {
+    animation: marquee 40s linear infinite;
+  }
+
+  .hover-pause:hover {
+    animation-play-state: paused;
+  }
+}
