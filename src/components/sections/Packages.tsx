@@ -42,19 +42,21 @@ export function Packages() {
                     {tours.map((tour) => (
                         <Card key={tour.id} className="relative flex flex-col overflow-hidden border-border-dim transition-all hover:shadow-xl bg-surface">
                             {/* Image Header */}
-                            <div className="w-full aspect-[4/3] overflow-hidden">
+                            <Link to={`/tours/${tour.id}`} className="w-full aspect-[4/3] overflow-hidden block">
                                 <img
                                     src={tour.image}
                                     alt={t(`tours.${tour.id}.title`)}
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                                 />
-                            </div>
+                            </Link>
 
                             <CardContent className="flex-1 flex flex-col items-center text-center p-6 gap-4">
                                 {/* Title */}
-                                <h3 className="text-[15px] font-bold text-primary leading-snug min-h-[45px] flex items-center justify-center transition-colors">
-                                    {t(`tours.${tour.id}.title`)}
-                                </h3>
+                                <Link to={`/tours/${tour.id}`} className="hover:underline">
+                                    <h3 className="text-[15px] font-bold text-primary leading-snug min-h-[45px] flex items-center justify-center transition-colors">
+                                        {t(`tours.${tour.id}.title`)}
+                                    </h3>
+                                </Link>
 
                                 {/* Duration */}
                                 <div className="flex items-center justify-center gap-1.5 text-text-muted text-xs font-medium mb-3">
@@ -69,7 +71,7 @@ export function Packages() {
 
                                 <Link to={`/tours/${tour.id}`} className="w-full mt-auto">
                                     <Button className="w-full bg-primary hover:bg-primary-hover text-primary-foreground rounded-md h-10 font-semibold shadow-md border-0 transition-colors">
-                                        {t('nav.book')}
+                                        {t('packages.view_more')}
                                     </Button>
                                 </Link>
                             </CardContent>
